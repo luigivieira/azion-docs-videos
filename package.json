@@ -29,5 +29,9 @@
   },
   "sideEffects": [
     "*.css"
-  ]
+  ],
+  "packageManager": "pnpm@10.30.3",
+  "pnpm": {
+    "onlyBuiltDependencies": ["esbuild"]
+  }
 }
