@@ -7,10 +7,13 @@
   "private": true,
   "dependencies": {
     "@remotion/cli": "4.0.434",
+    "@remotion/light-leaks": "^4.0.434",
+    "@remotion/media": "^4.0.434",
+    "@remotion/tailwind-v4": "4.0.434",
+    "@remotion/transitions": "^4.0.434",
     "react": "19.2.3",
     "react-dom": "19.2.3",
     "remotion": "4.0.434",
-    "@remotion/tailwind-v4": "4.0.434",
     "tailwindcss": "4.0.0"
   },
   "devDependencies": {
@@ -24,6 +27,8 @@
   "scripts": {
     "dev": "remotion studio",
     "build": "remotion bundle",
+    "render": "remotion render Video1-CreateFunction out/video1.mp4",
+    "render:hq": "remotion render Video1-CreateFunction out/video1.mp4 --codec h264 --crf 14 --scale 1",
     "upgrade": "remotion upgrade",
     "lint": "eslint src && tsc"
   },
@@ -32,6 +37,8 @@
   ],
   "packageManager": "pnpm@10.30.3",
   "pnpm": {
-    "onlyBuiltDependencies": ["esbuild"]
+    "onlyBuiltDependencies": [
+      "esbuild"
+    ]
   }
 }

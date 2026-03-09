@@ -11,9 +11,18 @@ importers:
       '@remotion/cli':
         specifier: 4.0.434
         version: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@remotion/light-leaks':
+        specifier: ^4.0.434
+        version: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      '@remotion/media':
+        specifier: ^4.0.434
+        version: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       '@remotion/tailwind-v4':
         specifier: 4.0.434
         version: 4.0.434(@remotion/bundler@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3))(webpack@5.105.0)
+      '@remotion/transitions':
+        specifier: ^4.0.434
+        version: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
       react:
         specifier: 19.2.3
         version: 19.2.3
@@ -409,6 +418,12 @@ packages:
   '@remotion/licensing@4.0.434':
     resolution: {integrity: sha512-Jp9pHUlQBOX7ZjDuG9OVIEDGU5JiN2eSjvHEDS8zwyIIGUaRwDhZRzvGULEiZpu1IJ6UMDpHqIylJ18Inl1PMg==}
 
+  '@remotion/light-leaks@4.0.434':
+    resolution: {integrity: sha512-c9ydCHpLbUagJemnbKFGbRNKhnU9vxdOH5DrEgwXPOR3/laviQMv05pUEoWBl+2iDF1LcjvWfvmuxgVPoJfj2w==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
+
   '@remotion/media-parser@4.0.434':
     resolution: {integrity: sha512-+vuVOTd3v9BR2WQE3N4CUsCCUb4z8U1bvvxKrP6NGL9nqudu6IQpueXHNwxc/RzDTaxJ1aH6xOLzB3Iqc6EnIA==}
 
@@ -418,6 +433,15 @@ packages:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
 
+  '@remotion/media@4.0.434':
+    resolution: {integrity: sha512-T6JoX4OjHrhrkQrI0c8AcVp2I9LSRb9B7/pYdJ0AO0rzyvBA7AfLTodQ2I4HwRaWZMSLx8QdO23F2yOsq1lacA==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
+
+  '@remotion/paths@4.0.434':
+    resolution: {integrity: sha512-6gd5NYtpWW4pdwM4P/+T6B6id9wzJnyJemeb2/7X3uGK9qVph+a8/+8uMHtRhOI9z0iQzpJEh0vB8I/oBL1Vwg==}
+
   '@remotion/player@4.0.434':
     resolution: {integrity: sha512-H3SugDjf0QS7lU85A/hej+zUqJLRd0EHfW0jBsu4kerYVXZqi2vswqf7MRqEwQhMGtySVrhI+n9fGBqfcAbRpw==}
     peerDependencies:
@@ -426,6 +450,12 @@ packages:
 
   '@remotion/renderer@4.0.434':
     resolution: {integrity: sha512-I0MT0A6YHpO420ntQjF0KzERetpYcnsHlMNUWlNFDeAzFuEjrOgUcZ+6NcUV1lX9nOhixLANvfuMpCrdZazdYg==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
+
+  '@remotion/shapes@4.0.434':
+    resolution: {integrity: sha512-sl/mvFRuYRfurGmhWXlr8e2QpF6QSHlId838i+GV0Rp5APRCFKgWEO2qemEqwhbtS8tjmo94ZUczvZ0T3yQZ2A==}
     peerDependencies:
       react: '>=16.8.0'
       react-dom: '>=16.8.0'
@@ -449,6 +479,12 @@ packages:
     resolution: {integrity: sha512-8B1aj3RyoQUAynF+8JhsNMOZj3jqd3+64nIiwJd3AH3hOO5gs0Jj6QM88jQIaVd7yc2N8BK/EqivJCjP905aTQ==}
     peerDependencies:
       '@remotion/bundler': 4.0.434
+
+  '@remotion/transitions@4.0.434':
+    resolution: {integrity: sha512-qI2XF6ZQ4iYgnUNAKElbPCUT2fdpcm9fRmnMpXmrF68eVXBTbzqxKLCrpB1HD/4ijYTMi/6OXuYoKCS1lmmqHg==}
+    peerDependencies:
+      react: '>=16.8.0'
+      react-dom: '>=16.8.0'
 
   '@remotion/web-renderer@4.0.434':
     resolution: {integrity: sha512-yYLQ/BbIlHd61pFH0B979UYWUnSMwubXvf1jeyu6w7/44Z2ZbI4h05fzzvIKEr9XZFZSVntBWeFUHuNCf/Tomg==}
@@ -2043,6 +2079,13 @@ snapshots:
 
   '@remotion/licensing@4.0.434': {}
 
+  '@remotion/light-leaks@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      remotion: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      zod: 4.3.6
+
   '@remotion/media-parser@4.0.434': {}
 
   '@remotion/media-utils@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
@@ -2053,6 +2096,16 @@ snapshots:
       react: 19.2.3
       react-dom: 19.2.3(react@19.2.3)
       remotion: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+
+  '@remotion/media@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      mediabunny: 1.37.0
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      remotion: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      zod: 4.3.6
+
+  '@remotion/paths@4.0.434': {}
 
   '@remotion/player@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
@@ -2083,6 +2136,12 @@ snapshots:
       - bufferutil
       - supports-color
       - utf-8-validate
+
+  '@remotion/shapes@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      '@remotion/paths': 4.0.434
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
 
   '@remotion/streaming@4.0.434': {}
 
@@ -2149,6 +2208,14 @@ snapshots:
       tailwindcss: 4.2.0
     transitivePeerDependencies:
       - webpack
+
+  '@remotion/transitions@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
+    dependencies:
+      '@remotion/paths': 4.0.434
+      '@remotion/shapes': 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      react: 19.2.3
+      react-dom: 19.2.3(react@19.2.3)
+      remotion: 4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
 
   '@remotion/web-renderer@4.0.434(react-dom@19.2.3(react@19.2.3))(react@19.2.3)':
     dependencies:
